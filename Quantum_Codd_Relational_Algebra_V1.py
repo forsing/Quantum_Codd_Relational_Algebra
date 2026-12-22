@@ -62,9 +62,9 @@ np.random.seed(39)
 
 
 FILES = (
-    Path("/Users/4c/Desktop/GHQ/data/loto7_4740_k101.csv"),
-    Path("/Users/4c/Desktop/GHQ/data/loto7_4740_k101_loto_2992.csv"),
-    Path("/Users/4c/Desktop/GHQ/data/loto7_4740_k101_loto_plus_1748.csv"),
+    Path("/data/loto7_4740_k101.csv"),
+    Path("/data/loto7_4740_k101_loto_2992.csv"),
+    Path("/data/loto7_4740_k101_loto_plus_1748.csv"),
 )
 
 
@@ -3587,17 +3587,17 @@ Exact Relational Normalization | Exact Global MAP
 loto7_4740_k101.csv
 VALIDACIJA | NLL 16.54864517
 TEST       | NLL 16.54845452
-NEXT       | 06 11 14 22 32 35 36
+NEXT       | 06 x 14 y 32 z 36
 
 loto7_4740_k101_loto_2992.csv
 VALIDACIJA | NLL 16.54811553
 TEST       | NLL 16.54860870
-NEXT       | 02 04 09 21 28 31 35
+NEXT       | 02 x 09 y 28 z 35
 
 loto7_4740_k101_loto_plus_1748.csv
 VALIDACIJA | NLL 16.54842886
 TEST       | NLL 16.54864194
-NEXT       | 08 17 24 29 30 35 36
+NEXT       | 08 x 24 y 30 z 36
 
 ==================================================================
 """
